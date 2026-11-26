@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f1f0e8" />
+  <title>园喵速查 · 校园猫咪服务</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar"><div class="brand"><span class="brand-mark">🐾</span><span>园喵速查</span></div><button class="icon-button" aria-label="更多" data-action="toast" data-message="这里是演示原型">···</button></header>
+    <main id="app" aria-live="polite"></main>
+    <nav class="tabbar" aria-label="主导航">
+      <button data-tab="home"><span>⌂</span><small>首页</small></button>
+      <button data-tab="report"><span>▣</span><small>上报</small></button>
+      <button data-tab="map"><span>♧</span><small>地图</small></button>
+      <button data-tab="help"><span>▤</span><small>科普救助</small></button>
+      <button data-tab="park"><span>🐾</span><small>乐园</small></button>
+    </nav>
+    <div id="toast" class="toast" role="status"></div>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
